@@ -14,6 +14,14 @@ For the purpose of determining breaking changes:
 
 [python-versions]: https://devguide.python.org/versions/#supported-versions
 
+## [Unreleased]
+
+[unreleased]: https://github.com/rogdham/bigxml/compare/v1.3.0...HEAD
+
+### :house: Internal
+
+- Update CI dependencies
+
 ## [1.3.0] - 2026-10-11
 
 This release brings official support for Python 3.15.
